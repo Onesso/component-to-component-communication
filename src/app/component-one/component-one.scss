@@ -1,0 +1,9 @@
+.componentOne {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+
+  .inputOne {
+    border: 1px solid black;
+  }
+}

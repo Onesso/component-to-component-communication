@@ -1,0 +1,11 @@
+<div class="componentOne">
+  <label for="inputOne">input One</label>
+
+  <input
+    class="inputOne"
+    type="text"
+    id="inputOne"
+    #inputBox
+    (input)="takeDataToSend(inputBox.value)"
+  />
+</div>
