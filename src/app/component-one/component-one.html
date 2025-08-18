@@ -5,6 +5,7 @@
     class="inputOne"
     type="text"
     id="inputOne"
+    [value]="receivedValueFromComponentTwo"
     #inputBox
     (input)="takeDataToSend(inputBox.value)"
   />

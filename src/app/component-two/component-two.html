@@ -1,4 +1,10 @@
 <div class="componentTwo">
   <label for="inputTwo">input Two</label>
-  <input type="text" id="inputTwo" [value]="receivedValue" />
+  <input
+    type="text"
+    id="inputTwo"
+    [value]="receivedValue"
+    #inputBox
+    (input)="takeDataToSendToComponentOne(inputBox.value)"
+  />
 </div>

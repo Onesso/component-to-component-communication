@@ -17,4 +17,8 @@ export class ComponentTwo implements OnInit {
       this.receivedValue = value;
     });
   }
+
+  takeDataToSendToComponentOne(value: string) {
+    this.sharedService.updateData(value);
+  }
 }
